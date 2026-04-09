@@ -1,0 +1,53 @@
+site_name: "Q&A Site"
+site_description: "よくある質問と回答をまとめたサイト"
+site_url: ""
+
+theme:
+  name: material
+  language: ja
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - content.code.copy
+    - content.action.edit
+    - content.action.view
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.tabs.link
+    - content.grid
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed
+  - pymdownx.emoji:
+      emoji_index: !!python/name:materialx.emoji.twemoji
+      emoji_generator: !!python/name:materialx.emoji.to_svg
+
+extra:
+  search:
+    language: "ja"
+  social:
+    - icon: material/help-circle
+      link: /
+
+nav:
+  - ホーム: index.md
+  - ネットワーク:
+      - ネットワーク Q&A 一覧: network/index.md
+      - Wi-Fiにつながらない: network/wifi-not-working.md
+      - 通信が遅い: network/slow-connection.md
+  - アカウント:
+      - アカウント Q&A 一覧: account/index.md
+      - パスワードをリセットしたい: account/password-reset.md
+      - ログインできない: account/cannot-login.md
+  - システム:
+      - システム Q&A 一覧: system/index.md
+      - 更新エラー: system/update-error.md
